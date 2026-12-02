@@ -1,16 +1,16 @@
-# e_menza
+# E-Menza: Mobile App
 
-A new Flutter project.
+Mobile app for a student canteen, built with Flutter and Firebase. Students pay for meals from their phone instead of waiting in line at a cash-only terminal.
 
-## Getting Started
+## Features
+- Login with card number and PIN (stored as a SHA-256 hash), and PIN reset by email
+- Browse meals by category and buy breakfast, lunch and dinner
+- Top up the balance (simulated card payment)
+- Admin panel for managing meals and students
+- Light and dark theme
 
-This project is a starting point for a Flutter application.
+## Tech
+Flutter (Dart), Firebase Cloud Firestore, and Node.js scripts (firebase-admin) for importing data
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## How to run
+Connect your own Firebase project with `flutterfire configure`, then run `flutter pub get` and `flutter run`.
